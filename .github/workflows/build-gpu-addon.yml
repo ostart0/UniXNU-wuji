@@ -21,7 +21,7 @@ on:
         default: true
         type: boolean
       publish_private_tag:
-        description: 'Publish zip to PRIVATE K1ym/UniXNU-wuji-artifacts release tag (no public binary artifact)'
+        description: 'Publish zip to PRIVATE YOUR_GITHUB_USER/UniXNU-wuji-artifacts release tag (no public binary artifact)'
         required: false
         default: ''
         type: string
@@ -33,7 +33,7 @@ jobs:
     env:
       HOMEBREW_NO_AUTO_UPDATE: '1'
       HOMEBREW_NO_INSTALL_CLEANUP: '1'
-      PRIV_REPO: 'K1ym/UniXNU-wuji-artifacts'
+      PRIV_REPO: 'YOUR_GITHUB_USER/UniXNU-wuji-artifacts'
     steps:
       - name: Checkout UniXNU-wuji (patches & scripts)
         uses: actions/checkout@v4
@@ -68,7 +68,7 @@ jobs:
             --target "${{ inputs.target }}" \
             ${pub_args[@]+"${pub_args[@]}"}
 
-      - name: Publish zip to PRIVATE K1ym/UniXNU-wuji-artifacts release
+      - name: Publish zip to PRIVATE YOUR_GITHUB_USER/UniXNU-wuji-artifacts release
         if: inputs.publish_private_tag != ''
         shell: bash
         env:
