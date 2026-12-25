@@ -38,7 +38,7 @@ jobs:
           submodules: recursive
       - uses: actions/checkout@v4
         with:
-          repository: YOUR_GITHUB_USER/uefi-wuji   # your PRIVATE fork of K1ym/uefi-wuji (wuji branch) with Binaries/wuji
+          repository: ostart0/uefi-wuji   # your PRIVATE fork of K1ym/uefi-wuji (wuji branch) with Binaries/wuji
           token: ${{ secrets.ARTIFACTS_TOKEN }}
           path: uefi-example
           submodules: recursive   # the firmware volume builds from the checkout's submodules
