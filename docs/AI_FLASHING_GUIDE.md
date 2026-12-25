@@ -68,7 +68,7 @@
 | --- | --- | --- |
 | `gen80200_gmu.bin` | 114,231 B | `259c6a9f3b59333da4d99a966dc313853b571989b35022464ceb38e9aaef4e8c` |
 | `gen80200_sqe.fw` | 121,172 B | `1f1c7bae8050a9910902ec42b3d741ff3a68bc21114dea966a502ade2a9b606d` |
-| `gen80200_zap.mbn` | 12,288 B | `218140bf234184d45a03558793c863b5d66dde7a6c20d0d0d3c067d8ab8e425b` |
+| `gen80200_zap.mbn` | 12,288 B | `ef1732fa353c206f0e660f81c841f7431b27aada63586f9d866e4b10ea0e111f` |
 | `gen80200_aqe.fw` | 25,880 B | `ed7916ca84e663d63fa94b0d40cc8c222e362e6cff860c539a8cca30d3721b68` |
 
 ### 2.2 UEFI 专有 DXE 二进制

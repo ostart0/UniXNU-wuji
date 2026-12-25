@@ -548,7 +548,7 @@ fw_pins = [
     ('gen80200_gmu.bin', 'native_adreno_firmware_image',     114231, '259c6a9f3b59333da4d99a966dc313853b571989b35022464ceb38e9aaef4e8c'),
     ('gen80200_sqe.fw',  'native_adreno_sqe_firmware_image', 121172, '1f1c7bae8050a9910902ec42b3d741ff3a68bc21114dea966a502ade2a9b606d'),
     ('gen80200_aqe.fw',  'native_adreno_aqe_firmware_image',  25880, 'ed7916ca84e663d63fa94b0d40cc8c222e362e6cff860c539a8cca30d3721b68'),
-    ('gen80200_zap.mbn', 'native_adreno_zap_image',           12288, '218140bf234184d45a03558793c863b5d66dde7a6c20d0d0d3c067d8ab8e425b'),
+    ('gen80200_zap.mbn', 'native_adreno_zap_image',           12288, 'ef1732fa353c206f0e660f81c841f7431b27aada63586f9d866e4b10ea0e111f'),
 ]
 fw_asm_lines = ['.section __DATA,__const']
 for fname, sym, exp_len, exp_sha in fw_pins:
